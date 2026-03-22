@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nysha Hair Braiding | Luxury Salon</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .serif { font-family: 'Playfair Display', serif; }
+        .bg-luxury-plum { background-color: #4c1d6f; }
+        .text-luxury-plum { color: #4c1d6f; }
+        .border-luxury-lavender { border-color: #d8b4fe; }
+        .bg-soft-cream { background-color: #faf9f6; }
+    </style>
+</head>
+<body class="bg-white text-gray-800 leading-relaxed">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+        
+            <div class="flex items-center gap-3">
+            
+                <!-- Logo Image -->
+                <div class="w-20 h-20 rounded-full border border-luxury-plum overflow-hidden">
+                    <img 
+                        src="images/logo.png" 
+                        alt="Nysha Logo" 
+                        class="w-full h-full object-cover"
+                    />
+                </div>
+
+                <span class="serif text-xl tracking-widest uppercase font-semibold text-luxury-plum">
+                    Nysha
+                </span>
+            </div>
+
+            <div class="hidden md:flex space-x-8 uppercase text-xs tracking-widest font-semibold">
+                <a href="#home" class="hover:text-purple-400 transition">Home</a>
+                <a href="#about" class="hover:text-purple-400 transition">About</a>
+                <a href="#services" class="hover:text-purple-400 transition">Services</a>
+                <a href="#contact" class="hover:text-purple-400 transition">Book Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-soft-cream z-0">
+            <!-- Decorative circle to mimic logo -->
+            <div class="absolute -top-24 -right-24 w-96 h-96 border border-purple-100 rounded-full"></div>
+            <div class="absolute -bottom-24 -left-24 w-[500px] h-[500px] border border-purple-100 rounded-full"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-6 max-w-4xl">
+            <span class="uppercase tracking-[0.3em] text-sm mb-4 block text-gray-500">Excellence in Every Braid</span>
+            <h1 class="text-5xl md:text-7xl mb-6 text-luxury-plum">Artistry, Tradition, and <span class="italic">Modern Style.</span></h1>
+            <p class="text-lg md:text-xl text-gray-600 mb-10 max-w-2xl mx-auto">
+                Specializing in expertly crafted braid styles designed to enhance your natural beauty and confidence.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#contact" class="bg-luxury-plum text-white px-10 py-4 uppercase text-xs tracking-widest hover:bg-black transition duration-500">Book Appointment</a>
+                <a href="#services" class="border border-luxury-plum text-luxury-plum px-10 py-4 uppercase text-xs tracking-widest hover:bg-luxury-plum hover:text-white transition duration-500">Explore Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div class="relative">
+                <div class="aspect-[4/5] bg-gray-200 overflow-hidden shadow-2xl">
+                    <!-- Image Placeholder -->
+                    <img src="images/low_maintenance_protective_box_braids_v5fe6.webp" alt="Stylist at work" class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-700">
+                </div>
+                <div class="absolute -bottom-6 -right-6 bg-luxury-plum p-8 text-white hidden lg:block">
+                    <p class="serif text-3xl italic">10+ Years</p>
+                    <p class="uppercase text-[10px] tracking-widest mt-2">Professional Experience</p>
+                </div>
+            </div>
+            <div>
+                <h2 class="text-4xl mb-8 text-luxury-plum">Meet Nysha</h2>
+                <div class="space-y-6 text-gray-600 text-lg leading-relaxed">
+                    <p>Led by Nysha, a highly skilled braiding specialist, our salon is deeply rooted in traditional African braiding techniques and modern American trends.</p>
+                    <p>Nysha and her team are recognized for their speed, precision, and consistently high-quality results. Whether you're looking for the tension-free comfort of knotless braids or a bold cultural statement, we bring your vision to life with skilled hands and an eye for detail.</p>
+                </div>
+                <div class="mt-10 border-l-2 border-luxury-lavender pl-6 italic text-gray-500">
+                    "Every style is neat, long‑lasting, and tailored specifically to you."
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-soft-cream">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl text-luxury-plum mb-4">Our Specialties</h2>
+                <div class="w-24 h-px bg-luxury-plum mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service Item -->
+                <div class="bg-white p-10 group hover:shadow-xl transition duration-500 border border-transparent hover:border-purple-100">
+                    <h3 class="serif text-2xl mb-4 text-luxury-plum">Knotless Braids</h3>
+                    <p class="text-gray-500 mb-6 text-sm">Tension-free and natural-looking. The ultimate choice for comfort and protection.</p>
+                    <span class="text-[10px] uppercase tracking-widest border-b border-luxury-plum pb-1">Starting from $180</span>
+                </div>
+                <!-- Service Item -->
+                <div class="bg-white p-10 group hover:shadow-xl transition duration-500 border border-transparent hover:border-purple-100">
+                    <h3 class="serif text-2xl mb-4 text-luxury-plum">Cornrows</h3>
+                    <p class="text-gray-500 mb-6 text-sm">Classic, clean, and versatile. Expertly crafted geometric patterns for a neat finish.</p>
+                    <span class="text-[10px] uppercase tracking-widest border-b border-luxury-plum pb-1">Starting from $80</span>
+                </div>
+                <!-- Service Item -->
+                <div class="bg-white p-10 group hover:shadow-xl transition duration-500 border border-transparent hover:border-purple-100">
+                    <h3 class="serif text-2xl mb-4 text-luxury-plum">Senegalese Twists</h3>
+                    <p class="text-gray-500 mb-6 text-sm">Elegant and lightweight. A sophisticated look that protects your natural hair.</p>
+                    <span class="text-[10px] uppercase tracking-widest border-b border-luxury-plum pb-1">Starting from $200</span>
+                </div>
+                <!-- Additional Services -->
+                <div class="bg-white p-10 group hover:shadow-xl transition duration-500 border border-transparent hover:border-purple-100">
+                    <h3 class="serif text-2xl mb-4 text-luxury-plum">Box Braids</h3>
+                    <p class="text-gray-500 mb-6 text-sm">Timeless and protective styles that never go out of fashion.</p>
+                    <span class="text-[10px] uppercase tracking-widest border-b border-luxury-plum pb-1">Starting from $150</span>
+                </div>
+                <div class="bg-white p-10 group hover:shadow-xl transition duration-500 border border-transparent hover:border-purple-100">
+                    <h3 class="serif text-2xl mb-4 text-luxury-plum">Faux Locs</h3>
+                    <p class="text-gray-500 mb-6 text-sm">Bold and stylish locs without the long-term commitment.</p>
+                    <span class="text-[10px] uppercase tracking-widest border-b border-luxury-plum pb-1">Starting from $220</span>
+                </div>
+                <div class="bg-white p-10 group hover:shadow-xl transition duration-500 border border-transparent hover:border-purple-100">
+                    <h3 class="serif text-2xl mb-4 text-luxury-plum">Crochet Styles</h3>
+                    <p class="text-gray-500 mb-6 text-sm">Fast, flexible, and fully customizable to your desired volume.</p>
+                    <span class="text-[10px] uppercase tracking-widest border-b border-luxury-plum pb-1">Starting from $120</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Placeholder Section (Adds Completeness) -->
+    <section class="py-24 bg-white overflow-hidden">
+        <div class="flex space-x-4 animate-scroll">
+            <img src="images/1000144079.jpg" class="w-64 h-80 object-cover grayscale opacity-80" alt="Style 1">
+            <img src="images/1000144082.jpg" class="w-64 h-80 object-cover" alt="Style 2">
+            <img src="images/1000144085.jpg" class="w-64 h-80 object-cover grayscale opacity-80" alt="Style 3">
+            <img src="images/c19t_v9.webp" class="w-64 h-80 object-cover" alt="Style 4">
+        </div>
+    </section>
+
+    <!-- Contact & Booking Section -->
+    <section id="contact" class="py-24 bg-luxury-plum text-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-4xl mb-4">Request Your Session</h2>
+            <p class="text-purple-200 mb-12 uppercase text-[10px] tracking-[0.4em]">Let’s bring your vision to life</p>
+            
+            <form class="grid md:grid-cols-2 gap-6 text-left">
+                <div class="space-y-2">
+                    <label class="text-[10px] uppercase tracking-widest text-purple-200">Full Name</label>
+                    <input type="text" class="w-full bg-transparent border-b border-purple-400 py-3 focus:outline-none focus:border-white transition" placeholder="Nysha Smith">
+                </div>
+                <div class="space-y-2">
+                    <label class="text-[10px] uppercase tracking-widest text-purple-200">Phone Number</label>
+                    <input type="tel" class="w-full bg-transparent border-b border-purple-400 py-3 focus:outline-none focus:border-white transition" placeholder="(555) 000-0000">
+                </div>
+                <div class="space-y-2">
+                    <label class="text-[10px] uppercase tracking-widest text-purple-200">Desired Hair Style</label>
+                    <select class="w-full bg-transparent border-b border-purple-400 py-3 focus:outline-none focus:border-white transition appearance-none">
+                        <option class="text-black">Knotless Braids</option>
+                        <option class="text-black">Cornrows</option>
+                        <option class="text-black">Box Braids</option>
+                        <option class="text-black">Other</option>
+                    </select>
+                </div>
+                <div class="space-y-2">
+                    <label class="text-[10px] uppercase tracking-widest text-purple-200">Preferred Time Slot</label>
+                    <input type="datetime-local" class="w-full bg-transparent border-b border-purple-400 py-3 focus:outline-none focus:border-white transition">
+                </div>
+                <div class="md:col-span-2 pt-8">
+                    <button type="submit" class="w-full bg-white text-luxury-plum py-4 uppercase text-xs tracking-[0.2em] font-bold hover:bg-luxury-lavender hover:text-white transition duration-500">
+                        Confirm Appointment Request
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-white border-t border-gray-100 text-center">
+        <div class="max-w-7xl mx-auto px-6">
+            <p class="serif text-2xl text-luxury-plum mb-4 tracking-widest uppercase">Nysha</p>
+            <div class="flex justify-center space-x-6 text-gray-400 text-xs tracking-widest mb-8">
+                <a href="#" class="hover:text-luxury-plum">Instagram</a>
+                <a href="#" class="hover:text-luxury-plum">Facebook</a>
+                <a href="#" class="hover:text-luxury-plum">Pinterest</a>
+            </div>
+            <p class="text-[10px] text-gray-400 uppercase tracking-widest">&copy; Nysha Hair Braiding. Crafted for Confidence.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
